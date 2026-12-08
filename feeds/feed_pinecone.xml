@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:59:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:47:54 +0000</lastBuildDate>
+    <item>
+      <title>pg_pinecone now deploys on Render in one click</title>
+      <link>https://www.pinecone.io/blog/pg-pinecone-render/</link>
+      <description>pg_pinecone now deploys on Render in one click</description>
+      <guid isPermaLink="false">https://www.pinecone.io/blog/pg-pinecone-render/</guid>
+      <category>Product</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Our data plane doesn't run on Postgres anymore</title>
       <link>https://www.pinecone.io/blog/postgres-to-foundationdb/</link>
@@ -1000,14 +1008,6 @@
       <guid isPermaLink="false">https://www.pinecone.io/blog/working-at-scale/</guid>
       <category>Engineering</category>
       <pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Launch production-grade architectures using Pinecone's vector database in minutes with the AWS Reference Architecture</title>
-      <link>https://www.pinecone.io/blog/aws-reference-architecture/</link>
-      <description>Launch production-grade architectures using Pinecone's vector database in minutes with the AWS Reference Architecture</description>
-      <guid isPermaLink="false">https://www.pinecone.io/blog/aws-reference-architecture/</guid>
-      <category>Engineering</category>
-      <pubDate>Mon, 27 Nov 2023 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
