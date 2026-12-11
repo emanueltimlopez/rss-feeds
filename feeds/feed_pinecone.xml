@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:58:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:59:48 +0000</lastBuildDate>
+    <item>
+      <title>pg_pinecone now deploys on Dokploy and CapRover in one click</title>
+      <link>https://www.pinecone.io/blog/pg-pinecone-dokploy-caprover/</link>
+      <description>pg_pinecone now deploys on Dokploy and CapRover in one click</description>
+      <guid isPermaLink="false">https://www.pinecone.io/blog/pg-pinecone-dokploy-caprover/</guid>
+      <category>Product</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>pg_pinecone now deploys on Render in one click</title>
       <link>https://www.pinecone.io/blog/pg-pinecone-render/</link>
@@ -1000,14 +1008,6 @@
       <guid isPermaLink="false">https://www.pinecone.io/blog/pinecone-algorithms-set-new-records-for-bigann/</guid>
       <category>Engineering</category>
       <pubDate>Thu, 11 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Practical Tips for Working with Pinecone at Scale</title>
-      <link>https://www.pinecone.io/blog/working-at-scale/</link>
-      <description>Practical Tips for Working with Pinecone at Scale</description>
-      <guid isPermaLink="false">https://www.pinecone.io/blog/working-at-scale/</guid>
-      <category>Engineering</category>
-      <pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
