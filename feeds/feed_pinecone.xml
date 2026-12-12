@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:59:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:45:26 +0000</lastBuildDate>
+    <item>
+      <title>Materialized writes: optimistic concurrency for bulk updates</title>
+      <link>https://www.pinecone.io/blog/materialized-writes/</link>
+      <description>Materialized writes: optimistic concurrency for bulk updates</description>
+      <guid isPermaLink="false">https://www.pinecone.io/blog/materialized-writes/</guid>
+      <category>Engineering</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>pg_pinecone now deploys on Dokploy and CapRover in one click</title>
       <link>https://www.pinecone.io/blog/pg-pinecone-dokploy-caprover/</link>
@@ -1000,14 +1008,6 @@
       <guid isPermaLink="false">https://www.pinecone.io/blog/serverless-architecture/</guid>
       <category>Engineering</category>
       <pubDate>Tue, 16 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pinecone algorithms set new records for BigANN</title>
-      <link>https://www.pinecone.io/blog/pinecone-algorithms-set-new-records-for-bigann/</link>
-      <description>Pinecone algorithms set new records for BigANN</description>
-      <guid isPermaLink="false">https://www.pinecone.io/blog/pinecone-algorithms-set-new-records-for-bigann/</guid>
-      <category>Engineering</category>
-      <pubDate>Thu, 11 Jan 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
