@@ -13,38 +13,14 @@
       <link>https://www.anthropic.com/research</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:51:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:04:40 +0000</lastBuildDate>
     <item>
-      <title>Testing Claude on real-world electronics design</title>
-      <link>https://www.anthropic.com/research/claude-electronics-design</link>
-      <description>Testing Claude on real-world electronics design</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/claude-electronics-design</guid>
+      <title>Looking back on the 2026 midterms</title>
+      <link>https://www.anthropic.com/research/2026-midterms</link>
+      <description>Looking back on the 2026 midterms</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/2026-midterms</guid>
       <category>Research</category>
-      <pubDate>Wed, 26 Jun 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Early progress on accelerating drug development with Claude</title>
-      <link>https://www.anthropic.com/research/early-progress-drug-development</link>
-      <description>Early progress on accelerating drug development with Claude</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/early-progress-drug-development</guid>
-      <category>Research</category>
-      <pubDate>Sat, 11 May 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Understanding the acceleration in AI capabilities</title>
-      <link>https://www.anthropic.com/research/acceleration-in-ai-capabilities</link>
-      <description>Understanding the acceleration in AI capabilities</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/acceleration-in-ai-capabilities</guid>
-      <category>Research</category>
-      <pubDate>Mon, 29 Apr 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A new dwarf planet, hidden in public data</title>
-      <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
-      <description>A new dwarf planet, hidden in public data</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
-      <category>Research</category>
-      <pubDate>Sun, 28 Apr 2024 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 01 Dec 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Frontier Red Team</title>
@@ -52,71 +28,7 @@
       <description>Frontier Red Team</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/team/frontier-red-team</guid>
       <category>Research</category>
-      <pubDate>Sun, 28 Apr 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>An alignment assessment of the UK AISI cybertesting incident</title>
-      <link>https://www.anthropic.com/research/alignment-assessment-ukaisi</link>
-      <description>An alignment assessment of the UK AISI cybertesting incident</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/alignment-assessment-ukaisi</guid>
-      <category>Research</category>
-      <pubDate>Fri, 22 Mar 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Migrating our Messages API to Rust</title>
-      <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
-      <description>Migrating our Messages API to Rust</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/migrating-api-to-rust</guid>
-      <category>Research</category>
-      <pubDate>Sun, 10 Mar 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Teaching AI to build scientific models</title>
-      <link>https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</link>
-      <description>Teaching AI to build scientific models</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</guid>
-      <category>Research</category>
-      <pubDate>Fri, 02 Feb 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can coding agents accelerate social science?</title>
-      <link>https://www.anthropic.com/research/social-science-rct</link>
-      <description>Can coding agents accelerate social science?</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
-      <category>Research</category>
-      <pubDate>Tue, 09 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Working at the frontier shapes expectations for the future</title>
-      <link>https://www.anthropic.com/research/expectations-for-the-future</link>
-      <description>Working at the frontier shapes expectations for the future</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/expectations-for-the-future</guid>
-      <category>Research</category>
-      <pubDate>Fri, 05 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Claude designed protein binders against scorpion neurotoxins</title>
-      <link>https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</link>
-      <description>How Claude designed protein binders against scorpion neurotoxins</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
-      <category>Research</category>
-      <pubDate>Sun, 31 Dec 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Measuring model capabilities for pacing the frontier</title>
-      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-      <description>Measuring model capabilities for pacing the frontier</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
-      <category>Research</category>
-      <pubDate>Fri, 29 Sep 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Working with AI</title>
-      <link>https://www.anthropic.com/research/working-with-ai</link>
-      <description>Working with AI</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/working-with-ai</guid>
-      <category>Research</category>
-      <pubDate>Thu, 14 Sep 2023 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 13 Sep 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Interpretability</title>
@@ -124,31 +36,7 @@
       <description>Interpretability</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/team/interpretability</guid>
       <category>Research</category>
-      <pubDate>Sun, 03 Sep 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Societal Impacts</title>
-      <link>https://www.anthropic.com/research/team/societal-impacts</link>
-      <description>Societal Impacts</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/team/societal-impacts</guid>
-      <category>Research</category>
-      <pubDate>Wed, 02 Aug 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The political economy of multi-agent governance</title>
-      <link>https://www.anthropic.com/research/multi-agent-governance</link>
-      <description>The political economy of multi-agent governance</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
-      <category>Research</category>
-      <pubDate>Fri, 23 Jun 2023 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building strong safety evaluations</title>
-      <link>https://www.anthropic.com/research/building-strong-safety-evaluations</link>
-      <description>Building strong safety evaluations</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/building-strong-safety-evaluations</guid>
-      <category>Research</category>
-      <pubDate>Sun, 21 May 2023 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 13 Jul 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Alignment</title>
@@ -156,23 +44,63 @@
       <description>Alignment</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/team/alignment</guid>
       <category>Research</category>
-      <pubDate>Sun, 14 May 2023 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 27 May 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Looking back on the 2026 midterms</title>
-      <link>https://www.anthropic.com/research/2026-midterms</link>
-      <description>Looking back on the 2026 midterms</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/2026-midterms</guid>
+      <title>Early progress on accelerating drug development with Claude</title>
+      <link>https://www.anthropic.com/research/early-progress-drug-development</link>
+      <description>Early progress on accelerating drug development with Claude</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/early-progress-drug-development</guid>
       <category>Research</category>
-      <pubDate>Fri, 31 Mar 2023 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 24 May 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Economics</title>
-      <link>https://www.anthropic.com/research/team/economics</link>
-      <description>Economics</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/team/economics</guid>
+      <title>Understanding the acceleration in AI capabilities</title>
+      <link>https://www.anthropic.com/research/acceleration-in-ai-capabilities</link>
+      <description>Understanding the acceleration in AI capabilities</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/acceleration-in-ai-capabilities</guid>
       <category>Research</category>
-      <pubDate>Fri, 24 Mar 2023 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 03 May 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Building strong safety evaluations</title>
+      <link>https://www.anthropic.com/research/building-strong-safety-evaluations</link>
+      <description>Building strong safety evaluations</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/building-strong-safety-evaluations</guid>
+      <category>Research</category>
+      <pubDate>Wed, 17 Apr 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Investigating vault particles with Claude</title>
+      <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
+      <description>Investigating vault particles with Claude</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
+      <category>Research</category>
+      <pubDate>Sat, 06 Apr 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Teaching AI to build scientific models</title>
+      <link>https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</link>
+      <description>Teaching AI to build scientific models</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</guid>
+      <category>Research</category>
+      <pubDate>Fri, 09 Feb 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>An alignment assessment of the UK AISI cybertesting incident</title>
+      <link>https://www.anthropic.com/research/alignment-assessment-ukaisi</link>
+      <description>An alignment assessment of the UK AISI cybertesting incident</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/alignment-assessment-ukaisi</guid>
+      <category>Research</category>
+      <pubDate>Wed, 31 Jan 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Societal Impacts</title>
+      <link>https://www.anthropic.com/research/team/societal-impacts</link>
+      <description>Societal Impacts</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/team/societal-impacts</guid>
+      <category>Research</category>
+      <pubDate>Thu, 18 Jan 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The components of agent memory</title>
@@ -180,7 +108,7 @@
       <description>The components of agent memory</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/components-of-agent-memory</guid>
       <category>Research</category>
-      <pubDate>Wed, 22 Mar 2023 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 06 Jan 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Progress on provable inference for large language models</title>
@@ -188,7 +116,7 @@
       <description>Progress on provable inference for large language models</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/provable-inference</guid>
       <category>Research</category>
-      <pubDate>Sun, 19 Mar 2023 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 29 Dec 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Updating our coordinated vulnerability disclosure policy timelines</title>
@@ -196,7 +124,47 @@
       <description>Updating our coordinated vulnerability disclosure policy timelines</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</guid>
       <category>Research</category>
-      <pubDate>Sat, 07 Jan 2023 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 17 Oct 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Working with AI</title>
+      <link>https://www.anthropic.com/research/working-with-ai</link>
+      <description>Working with AI</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/working-with-ai</guid>
+      <category>Research</category>
+      <pubDate>Sat, 02 Sep 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Economics</title>
+      <link>https://www.anthropic.com/research/team/economics</link>
+      <description>Economics</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/team/economics</guid>
+      <category>Research</category>
+      <pubDate>Thu, 20 Jul 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can coding agents accelerate social science?</title>
+      <link>https://www.anthropic.com/research/social-science-rct</link>
+      <description>Can coding agents accelerate social science?</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
+      <category>Research</category>
+      <pubDate>Wed, 21 Jun 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Migrating our Messages API to Rust</title>
+      <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
+      <description>Migrating our Messages API to Rust</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/migrating-api-to-rust</guid>
+      <category>Research</category>
+      <pubDate>Mon, 17 Apr 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Measuring model capabilities for pacing the frontier</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <description>Measuring model capabilities for pacing the frontier</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+      <category>Research</category>
+      <pubDate>Sun, 09 Apr 2023 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Wellbeing and AI use: A study of 2,000 Claude users</title>
@@ -204,7 +172,23 @@
       <description>Wellbeing and AI use: A study of 2,000 Claude users</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/wellbeing-ai-use</guid>
       <category>Research</category>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 30 Mar 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Claude designed protein binders against scorpion neurotoxins</title>
+      <link>https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</link>
+      <description>How Claude designed protein binders against scorpion neurotoxins</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
+      <category>Research</category>
+      <pubDate>Mon, 13 Feb 2023 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Testing Claude on real-world electronics design</title>
+      <link>https://www.anthropic.com/research/claude-electronics-design</link>
+      <description>Testing Claude on real-world electronics design</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/claude-electronics-design</guid>
+      <category>Research</category>
+      <pubDate>Mon, 09 Jan 2023 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
