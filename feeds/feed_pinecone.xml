@@ -8,7 +8,23 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:06:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:24:52 +0000</lastBuildDate>
+    <item>
+      <title>Introducing Open Knowledge Format support in Pinecone Nexus</title>
+      <link>https://www.pinecone.io/blog/nexus-okf/</link>
+      <description>Introducing Open Knowledge Format support in Pinecone Nexus</description>
+      <guid isPermaLink="false">https://www.pinecone.io/blog/nexus-okf/</guid>
+      <category>Product</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Always Warm: Disk Caching that Eliminates Cold Starts</title>
+      <link>https://www.pinecone.io/blog/disk-caching-cold-starts/</link>
+      <description>Always Warm: Disk Caching that Eliminates Cold Starts</description>
+      <guid isPermaLink="false">https://www.pinecone.io/blog/disk-caching-cold-starts/</guid>
+      <category>Engineering</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Materialized writes: optimistic concurrency for bulk updates</title>
       <link>https://www.pinecone.io/blog/materialized-writes/</link>
@@ -976,22 +992,6 @@
       <guid isPermaLink="false">https://www.pinecone.io/blog/vectors-as-ai-data-primitives/</guid>
       <category>Company</category>
       <pubDate>Wed, 24 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RAG makes LLMs better and equal</title>
-      <link>https://www.pinecone.io/blog/rag-study/</link>
-      <description>RAG makes LLMs better and equal</description>
-      <guid isPermaLink="false">https://www.pinecone.io/blog/rag-study/</guid>
-      <category>Engineering</category>
-      <pubDate>Tue, 16 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Pinecone and its partners are transforming GenAI with serverless</title>
-      <link>https://www.pinecone.io/blog/serverless-launch-partners/</link>
-      <description>How Pinecone and its partners are transforming GenAI with serverless</description>
-      <guid isPermaLink="false">https://www.pinecone.io/blog/serverless-launch-partners/</guid>
-      <category>Product</category>
-      <pubDate>Tue, 16 Jan 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Pinecone Serverless</title>
