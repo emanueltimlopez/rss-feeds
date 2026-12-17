@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:52:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:27:57 +0000</lastBuildDate>
+    <item>
+      <title>pg_pinecone v0.15.0: Speed Up, Memory Down!</title>
+      <link>https://www.pinecone.io/blog/pg-pinecone-v0-15/</link>
+      <description>pg_pinecone v0.15.0: Speed Up, Memory Down!</description>
+      <guid isPermaLink="false">https://www.pinecone.io/blog/pg-pinecone-v0-15/</guid>
+      <category>Product</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing Open Knowledge Format support in Pinecone Nexus</title>
       <link>https://www.pinecone.io/blog/nexus-okf/</link>
@@ -992,14 +1000,6 @@
       <guid isPermaLink="false">https://www.pinecone.io/blog/vectors-as-ai-data-primitives/</guid>
       <category>Company</category>
       <pubDate>Wed, 24 Jan 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Pinecone Serverless</title>
-      <link>https://www.pinecone.io/blog/serverless/</link>
-      <description>Introducing Pinecone Serverless</description>
-      <guid isPermaLink="false">https://www.pinecone.io/blog/serverless/</guid>
-      <category>Company</category>
-      <pubDate>Tue, 16 Jan 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Reimagining the vector database to enable knowledgeable AI</title>
